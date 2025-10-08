@@ -4,6 +4,7 @@ function Navbar({ activeTab, setActiveTab }) {
     { id: 'planner', label: 'Planner' },
     { id: 'recipes', label: 'Recipes' },
     { id: 'grocery-list', label: 'Grocery List' },
+    { id: 'future-directions', label: 'Future Directions' },
   ];
 
   return (

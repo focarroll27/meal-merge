@@ -4,6 +4,7 @@ import Landing from './components/Landing';
 import Planner from './components/Planner';
 import Recipes from './components/Recipes';
 import GroceryList from './components/GroceryList';
+import FutureDirections from './components/FutureDirections';
 
 function App() {
   const [activeTab, setActiveTab] = useState('landing');
@@ -18,6 +19,8 @@ function App() {
         return <Recipes />;
       case 'grocery-list':
         return <GroceryList />;
+      case 'future-directions':
+        return <FutureDirections />;
       default:
         return <Landing onStartPlanning={() => setActiveTab('planner')} />;
     }
